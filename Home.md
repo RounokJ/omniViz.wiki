@@ -6,8 +6,8 @@ The software uses python's tkinter library to create the GUI. Data is handled us
 
 NEW! (August 15, 2020) : omniViz offshoot named omniWeb can now display visualizations on the web. Using mpld3 library the powerful graphical options matplotlib offers are now available online. Check it out here: [https://rounok.com/omniWeb](https://rounok.com/omniWeb.html)
 
-## OmniViz showing stock data (mac)
+## OmniViz showing stock data
 <img src="https://github.com/RounokJ/omniViz/blob/master/wiki_images/omniViz_stockdata_2.0.png" width="500">
 
-## Multi plot version (Windows)
+## Multi plot version
 <img src="https://github.com/RounokJ/omniViz/blob/master/wiki_images/omniViz_stockdata.png" width="500">
